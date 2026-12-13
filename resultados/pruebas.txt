@@ -1,0 +1,22 @@
+test_actualizar (test_sistema.Pruebas.test_actualizar) ... ok
+test_aleatorio (test_sistema.Pruebas.test_aleatorio) ... ok
+test_busqueda (test_sistema.Pruebas.test_busqueda) ... ok
+test_csv (test_sistema.Pruebas.test_csv) ... ok
+test_csv_duplicado (test_sistema.Pruebas.test_csv_duplicado) ... ok
+test_csv_incorrecto (test_sistema.Pruebas.test_csv_incorrecto) ... ok
+test_datos_limite (test_sistema.Pruebas.test_datos_limite) ... ok
+test_duplicado (test_sistema.Pruebas.test_duplicado) ... ok
+test_eliminar (test_sistema.Pruebas.test_eliminar) ... ok
+test_intervalo_y_orden (test_sistema.Pruebas.test_intervalo_y_orden) ... ok
+test_invalido (test_sistema.Pruebas.test_invalido) ... ok
+test_ordenes_insercion (test_sistema.Pruebas.test_ordenes_insercion) ... ok
+test_prefijo (test_sistema.Pruebas.test_prefijo) ... ok
+test_rotaciones_cuatro_casos (test_sistema.Pruebas.test_rotaciones_cuatro_casos) ... ok
+test_top (test_sistema.Pruebas.test_top) ... ok
+test_trie_prefijo_de_otro (test_sistema.Pruebas.test_trie_prefijo_de_otro) ... ok
+test_vacio (test_sistema.Pruebas.test_vacio) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.035s
+
+OK

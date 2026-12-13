@@ -1,0 +1,1001 @@
+codigo,nombres,apellidos,edad,ciudad,puntaje
+100777,Elena,Chávez Cruz,78,Arequipa,33
+100508,Lucía,Pérez Cruz,54,Tacna,72
+100896,Lucía,Rivera Sánchez,43,Puno,117
+100923,Lucía,Ramos López,52,Andahuaylas,73
+100034,María Elena,Mendoza Paredes,57,Huancayo,766
+100484,Luis,Chávez Quispe,77,Arequipa,716
+100086,Andrea,Sánchez Castillo,81,Tacna,82
+100751,María Elena,Soto Vargas,59,Huancayo,256
+100355,Juan Carlos,Garrido Flores,20,Arequipa,590
+100524,María Elena,Medina Medina,40,Tacna,531
+100185,Sofía,Rivera Sánchez,41,Huancayo,446
+100810,Pablo,Garrido Díaz,62,Puno,341
+100419,Valeria,Vega Quispe,38,Ayacucho,421
+100616,Pablo,Pérez Vega,69,Ica,37
+100683,Sofía,Garrido Huamán,50,Ayacucho,118
+100502,Andrea,Morales Castillo,18,Ica,473
+100761,Elena,Garay Rojas,84,Ayacucho,637
+100050,Pablo,Ramos Chávez,24,Abancay,273
+100733,José Manuel,Rivera Pérez,74,Tacna,124
+100337,Juan Carlos,Ramos Salazar,48,Andahuaylas,318
+100451,Juan Carlos,Romero Vargas,29,Abancay,861
+100791,Ana Lucía,Chávez Quispe,37,Tacna,955
+100351,Luis,Castillo Cruz,52,Puno,854
+100468,Pablo,Díaz Flores,76,Ica,148
+100623,Andrea,Rojas Rivera,83,Andahuaylas,884
+100477,Pedro Luis,Sánchez Medina,71,Ayacucho,956
+100615,Carmen,Reyes García,54,Arequipa,857
+100555,Pablo,Morales López,75,Ica,495
+100366,Miguel,Huamán Romero,66,Tacna,955
+100771,Valeria,Morales Rojas,48,Huancayo,392
+100631,Lucía,Morales Medina,70,Cusco,325
+100941,Pablo,Cruz Rivera,66,Puno,679
+100798,José Manuel,Díaz Garay,34,Ica,988
+100497,Valeria,Morales Quispe,74,Lima,538
+100925,Sofía,García Campos,36,Puno,891
+100370,José Manuel,Garrido Díaz,51,Ayacucho,638
+100597,Andrea,Ramos Garrido,60,Ica,389
+100721,Valeria,Ramos Cruz,80,Ica,36
+100054,Pedro Luis,Flores Ramos,54,Abancay,764
+100427,Pedro Luis,Vargas Quispe,30,Tacna,170
+100057,Luis,Soto García,23,Ayacucho,815
+100265,María Elena,Pérez Aguilar,65,Puno,149
+100773,Lucía,Castillo Vargas,41,Andahuaylas,179
+100186,Pedro Luis,Salazar Morales,66,Huancayo,699
+100467,Lucía,Díaz Rivera,36,Abancay,472
+100790,Carmen,Chávez Sánchez,19,Tacna,922
+100175,Luis,Vega Romero,38,Lima,452
+100151,Miguel,Silva Pérez,72,Arequipa,467
+100742,Luis,Rojas Torres,79,Lima,242
+100114,Andrea,Silva Aguilar,55,Arequipa,22
+100429,Andrea,Sánchez García,24,Huancayo,763
+100966,Pablo,Reyes Soto,54,Abancay,621
+100019,Miguel,Flores Ramos,42,Huancayo,256
+100190,José Manuel,Ramos Quispe,23,Arequipa,807
+100415,Sofía,Garay Silva,64,Andahuaylas,92
+100590,Luis,Huamán Campos,71,Andahuaylas,205
+100667,José Manuel,Paredes Romero,64,Ica,513
+100764,Carmen,Reyes Mendoza,50,Tacna,990
+100222,Luis,Campos Morales,61,Lima,479
+100587,Pedro Luis,López Medina,46,Puno,990
+100582,Miguel,Garrido Paredes,68,Cusco,270
+100300,Ana Lucía,Chávez Aguilar,51,Huancayo,390
+100639,Miguel,Quispe Vega,47,Tacna,25
+100387,Valeria,Rivera Salazar,46,Lima,650
+100365,Sofía,Rivera Cruz,56,Puno,119
+100880,José Manuel,Garay Garay,56,Tacna,118
+100335,Ana Lucía,Flores Soto,35,Puno,464
+100017,Miguel,Vega Campos,71,Huancayo,760
+100203,José Manuel,Soto Vargas,30,Tacna,630
+100002,Elena,Sánchez Garay,65,Abancay,454
+100039,Sofía,Flores Morales,64,Lima,702
+100291,Miguel,Romero Soto,63,Cusco,407
+100494,Carmen,Rojas Quispe,76,Lima,678
+100248,Diego,Ramos Ramos,20,Cusco,805
+100507,Valeria,Flores López,44,Lima,849
+100897,Diego,Silva Rojas,47,Ayacucho,792
+100714,José Manuel,Paredes Soto,18,Arequipa,879
+100892,José Manuel,López Romero,50,Andahuaylas,112
+100077,Juan Carlos,López García,63,Abancay,602
+100912,Valeria,García Mendoza,51,Cusco,129
+100793,Elena,Castillo Quispe,26,Tacna,459
+100509,Miguel,Castillo Silva,31,Tacna,515
+100178,Lucía,Salazar Garay,84,Arequipa,469
+100843,Juan Carlos,Garay Díaz,69,Puno,702
+100201,Ana Lucía,Díaz Cruz,74,Lima,920
+100766,Pedro Luis,Huamán Salazar,36,Lima,129
+100910,Carmen,Salazar Ramos,59,Puno,611
+100294,Luis,Chávez Castillo,73,Lima,812
+100539,Ana Lucía,Morales Ramos,45,Puno,462
+100025,Lucía,Vargas Huamán,76,Puno,425
+100695,Ana Lucía,Huamán Vargas,58,Arequipa,383
+100211,José Manuel,Vega Rivera,78,Lima,93
+100425,Pedro Luis,Garrido Vargas,30,Ayacucho,831
+100529,José Manuel,Romero Garay,60,Lima,420
+100035,Miguel,Morales Vega,72,Cusco,991
+100929,Luis,Salazar Pérez,63,Lima,591
+100399,Diego,López Vega,79,Abancay,867
+100608,Ana Lucía,Aguilar Morales,65,Lima,780
+100299,Carmen,Silva Flores,72,Ica,997
+100849,Juan Carlos,Salazar Rivera,52,Cusco,184
+100669,Carmen,Cruz Medina,57,Ayacucho,359
+100283,Juan Carlos,Mendoza Morales,36,Huancayo,673
+100940,Andrea,Garrido López,21,Lima,764
+100945,Diego,Torres Vargas,76,Ayacucho,161
+100607,Miguel,Pérez Campos,59,Huancayo,610
+100960,Pedro Luis,Soto Garay,37,Andahuaylas,772
+100935,María Elena,Vega Garrido,52,Tacna,677
+100732,Elena,Díaz Salazar,74,Puno,279
+100288,Diego,Medina Castillo,32,Ayacucho,440
+100528,Ana Lucía,Pérez Vega,80,Ica,683
+100808,Luis,Garay Flores,68,Huancayo,56
+100230,Juan Carlos,Rojas Pérez,45,Andahuaylas,782
+100437,Carmen,Pérez Huamán,33,Cusco,509
+100029,Elena,Mendoza López,66,Ica,720
+100375,Lucía,Castillo Romero,63,Lima,406
+100820,María Elena,Vargas García,76,Lima,882
+100317,Valeria,Silva Vargas,69,Puno,296
+100561,Ana Lucía,Torres García,59,Andahuaylas,820
+100242,Sofía,Reyes Cruz,64,Lima,447
+100150,Ana Lucía,Flores Vargas,69,Ica,80
+100517,Andrea,Morales Pérez,61,Abancay,341
+100418,Rosa,Garrido Castillo,32,Ica,522
+100661,Diego,Soto Medina,62,Ayacucho,744
+100199,José Manuel,Flores Quispe,36,Arequipa,202
+100586,Rosa,Salazar López,27,Andahuaylas,974
+100326,Pablo,Chávez Medina,75,Huancayo,658
+100824,Valeria,Morales Ramos,58,Andahuaylas,450
+100703,Pedro Luis,Díaz Chávez,56,Arequipa,605
+100950,María Elena,Aguilar Castillo,27,Arequipa,472
+100516,Sofía,Garay Garay,65,Arequipa,78
+100865,Pedro Luis,Salazar Salazar,82,Puno,473
+100837,María Elena,Chávez Rivera,42,Ayacucho,619
+100878,Pablo,Castillo López,25,Tacna,105
+100360,Valeria,Cruz Garrido,82,Andahuaylas,40
+100595,Lucía,Cruz Chávez,74,Ica,535
+100789,Rosa,Aguilar Aguilar,54,Puno,418
+100189,Valeria,Vega Salazar,24,Ayacucho,67
+100067,Valeria,Quispe Romero,67,Arequipa,258
+100356,José Manuel,Huamán Garrido,36,Ayacucho,317
+100800,Andrea,López Salazar,28,Arequipa,572
+100903,Andrea,Ramos Paredes,60,Andahuaylas,686
+100921,Pedro Luis,Ramos Vega,72,Ica,370
+100943,Juan Carlos,Aguilar Pérez,41,Abancay,349
+100331,Pablo,Rojas Flores,35,Andahuaylas,79
+100728,Luis,Morales Paredes,30,Ica,789
+100397,María Elena,Vega Huamán,34,Huancayo,385
+100464,José Manuel,Mendoza Mendoza,39,Tacna,44
+100394,Elena,Aguilar Vega,48,Tacna,625
+100312,Luis,Medina Campos,75,Abancay,546
+100681,Lucía,Pérez Paredes,78,Abancay,376
+100745,Sofía,Chávez Medina,54,Puno,514
+100922,Elena,Mendoza Reyes,43,Huancayo,141
+100462,Carmen,Garay Ramos,79,Ayacucho,567
+100523,Ana Lucía,Cruz Morales,84,Lima,291
+100632,Pedro Luis,Medina Mendoza,52,Tacna,927
+100491,José Manuel,Reyes Vargas,29,Abancay,836
+100196,Sofía,Soto Aguilar,21,Puno,54
+100257,Andrea,Castillo Aguilar,48,Puno,83
+100694,Miguel,Flores García,58,Lima,859
+100741,Valeria,Paredes López,35,Cusco,293
+100578,Pablo,Cruz Reyes,35,Tacna,459
+100158,Juan Carlos,Soto Garrido,20,Arequipa,220
+100613,José Manuel,Romero Campos,85,Puno,113
+100393,Luis,Flores Pérez,33,Cusco,244
+100970,Elena,Ramos Paredes,76,Lima,113
+100689,Pablo,Salazar Romero,20,Ica,588
+100362,Lucía,Cruz López,55,Puno,1
+100817,Miguel,Flores Silva,71,Andahuaylas,680
+100402,Pedro Luis,Castillo Aguilar,26,Ica,557
+100093,Juan Carlos,Torres Morales,78,Cusco,650
+100918,Andrea,Aguilar Sánchez,20,Ayacucho,807
+100490,Pedro Luis,Aguilar Flores,31,Huancayo,752
+100452,Valeria,López Garay,63,Ica,346
+100252,Rosa,Reyes Medina,77,Tacna,646
+100654,Rosa,Paredes López,26,Tacna,37
+100770,Luis,Rojas Garay,43,Cusco,323
+100671,Luis,Castillo Torres,78,Arequipa,37
+100130,Diego,Pérez Aguilar,24,Ayacucho,279
+100638,Ana Lucía,Paredes Aguilar,73,Puno,761
+100992,Sofía,Soto Torres,61,Andahuaylas,508
+100343,Pablo,Aguilar Rivera,84,Arequipa,820
+100309,Pedro Luis,Campos Vargas,28,Puno,616
+100137,Rosa,Romero Pérez,59,Lima,81
+100089,Valeria,Vega Pérez,57,Tacna,617
+100328,Elena,Mendoza Cruz,74,Ayacucho,457
+100476,María Elena,Campos Morales,63,Huancayo,445
+100982,Carmen,Ramos Paredes,25,Lima,687
+100851,Andrea,Aguilar Castillo,38,Cusco,146
+100893,Sofía,Garay López,26,Abancay,797
+100376,Miguel,Aguilar Torres,22,Huancayo,157
+100179,Sofía,Aguilar Aguilar,74,Lima,587
+100027,José Manuel,Castillo Aguilar,68,Ayacucho,665
+100350,Carmen,Flores Quispe,21,Andahuaylas,511
+100500,Andrea,Rivera Romero,33,Arequipa,793
+100475,Carmen,Cruz Chávez,45,Huancayo,292
+100618,Pablo,Rojas Quispe,35,Lima,462
+100698,Rosa,Soto Cruz,74,Lima,829
+100051,Valeria,Vega Aguilar,26,Ica,555
+100212,Luis,Soto Pérez,38,Andahuaylas,812
+100382,Miguel,Castillo Flores,33,Abancay,811
+100884,José Manuel,Flores Paredes,81,Cusco,369
+100174,Miguel,Chávez Paredes,34,Huancayo,905
+100148,Pedro Luis,Garrido Pérez,68,Tacna,538
+100420,Elena,Medina Vargas,27,Andahuaylas,995
+100962,Valeria,Ramos Garrido,75,Tacna,696
+100149,Miguel,López Soto,41,Andahuaylas,443
+100976,María Elena,Reyes Quispe,84,Andahuaylas,311
+100080,Rosa,Mendoza Huamán,46,Ayacucho,970
+100776,Luis,Morales Garrido,50,Abancay,650
+100303,Carmen,López Ramos,56,Huancayo,546
+100996,Pedro Luis,Castillo Ramos,39,Huancayo,964
+100526,José Manuel,Mendoza Vega,61,Huancayo,42
+100775,Juan Carlos,Garrido Garay,51,Abancay,785
+100232,Elena,Salazar Ramos,21,Tacna,910
+100626,Luis,Ramos Pérez,79,Abancay,824
+100801,Andrea,Pérez Chávez,27,Cusco,161
+100562,Sofía,Vargas Díaz,77,Abancay,348
+100510,José Manuel,Huamán Morales,58,Ayacucho,998
+100841,Andrea,López Medina,65,Ica,575
+100495,Ana Lucía,Huamán Flores,77,Lima,273
+100120,Sofía,Flores López,30,Cusco,297
+100478,Andrea,Morales Salazar,71,Abancay,985
+100145,Rosa,Reyes Huamán,58,Abancay,781
+100030,Rosa,Díaz Castillo,77,Tacna,900
+100911,Luis,Díaz García,29,Puno,517
+100122,Sofía,Flores Rojas,63,Cusco,51
+100606,Luis,Díaz Salazar,78,Arequipa,549
+100062,Juan Carlos,Morales Quispe,73,Andahuaylas,903
+100872,Carmen,Campos Aguilar,69,Ayacucho,46
+100573,Andrea,Garay Silva,42,Ayacucho,566
+100006,Luis,Garrido Torres,82,Tacna,782
+100927,Carmen,Reyes Salazar,33,Andahuaylas,998
+100640,Ana Lucía,Torres Aguilar,61,Ica,961
+100440,Miguel,Medina López,43,Huancayo,521
+100730,Andrea,Castillo Garay,23,Cusco,140
+100194,Valeria,Paredes Díaz,84,Tacna,152
+100753,José Manuel,Huamán Rivera,58,Andahuaylas,402
+100627,Luis,Silva Huamán,82,Ica,545
+100572,Pablo,Cruz Silva,56,Tacna,835
+100018,Juan Carlos,Aguilar Huamán,32,Puno,597
+100743,Luis,Paredes Soto,21,Huancayo,485
+100915,Carmen,Ramos Paredes,47,Cusco,597
+100511,Pablo,Mendoza Castillo,66,Andahuaylas,841
+100574,Lucía,Garay Silva,32,Abancay,19
+100139,Sofía,Huamán Vargas,37,Puno,707
+100192,Diego,Vargas Castillo,78,Cusco,722
+100005,José Manuel,Castillo Rojas,59,Tacna,538
+100444,Andrea,Huamán Mendoza,76,Ica,350
+100021,Miguel,Vega Medina,51,Huancayo,495
+100214,Diego,Flores Sánchez,56,Abancay,964
+100065,Luis,Medina Pérez,44,Tacna,324
+100412,Pablo,Aguilar Romero,53,Arequipa,124
+100302,Andrea,Soto Torres,62,Andahuaylas,297
+100334,María Elena,Pérez Cruz,28,Ayacucho,946
+100193,Sofía,Ramos Sánchez,79,Abancay,206
+100665,Carmen,Rivera Romero,52,Andahuaylas,111
+100263,Lucía,Flores Garay,85,Abancay,653
+100648,Lucía,Garay Quispe,70,Ayacucho,734
+100811,Pablo,Quispe Vega,35,Cusco,987
+100233,Rosa,Vargas Ramos,78,Tacna,666
+100796,Diego,Medina Pérez,59,Arequipa,661
+100682,María Elena,Rivera Medina,29,Huancayo,237
+100805,María Elena,Rivera Rivera,40,Puno,903
+100483,Rosa,Rivera Rivera,22,Puno,806
+100361,Pablo,Mendoza Rivera,55,Cusco,9
+100839,Luis,Silva Salazar,31,Ayacucho,291
+100237,Sofía,Ramos Romero,85,Tacna,910
+100628,José Manuel,Morales Castillo,77,Arequipa,197
+100958,Ana Lucía,Huamán Mendoza,76,Arequipa,735
+100583,Rosa,García Campos,61,Arequipa,581
+100273,Diego,Mendoza Salazar,69,Puno,527
+100202,Valeria,Garrido Torres,30,Andahuaylas,143
+100014,Pablo,Huamán Rivera,49,Cusco,267
+100428,Andrea,Flores Chávez,52,Ayacucho,309
+100240,Juan Carlos,Sánchez Ramos,64,Abancay,63
+100085,Ana Lucía,Chávez Pérez,38,Puno,702
+100533,Luis,Cruz Quispe,55,Ayacucho,629
+100173,Lucía,Flores López,79,Andahuaylas,465
+100290,Miguel,Vargas Cruz,78,Ica,821
+100486,Diego,Medina Flores,28,Ica,457
+100330,Miguel,Garrido Rivera,32,Cusco,848
+100684,Diego,Silva Romero,37,Andahuaylas,335
+100319,Sofía,Quispe Vega,44,Huancayo,500
+100455,Pedro Luis,Soto Castillo,75,Cusco,464
+100250,José Manuel,Castillo Vargas,76,Huancayo,59
+100847,Sofía,Vega Paredes,57,Cusco,405
+100280,Carmen,Reyes García,45,Huancayo,74
+100456,María Elena,Vargas Aguilar,26,Ica,61
+100902,Pedro Luis,Rivera Díaz,22,Arequipa,418
+100762,Rosa,Medina López,71,Ayacucho,912
+100548,Andrea,Chávez Morales,66,Puno,82
+100181,José Manuel,Ramos Morales,62,Lima,182
+100558,Andrea,Castillo López,46,Cusco,774
+100629,Juan Carlos,Pérez Chávez,72,Ica,388
+100424,Lucía,Flores Chávez,62,Andahuaylas,282
+100844,Diego,Rivera Soto,32,Cusco,828
+100011,Elena,Salazar Medina,20,Abancay,211
+100200,Pedro Luis,Quispe Salazar,22,Tacna,612
+100426,María Elena,Flores Campos,23,Puno,449
+100535,Lucía,Romero Rojas,25,Andahuaylas,515
+100032,Luis,Flores Reyes,58,Huancayo,612
+100580,Valeria,Flores Pérez,36,Ica,226
+100405,Elena,Pérez Sánchez,25,Ica,971
+100278,Rosa,Ramos Vega,72,Ica,507
+100445,María Elena,Aguilar Ramos,66,Ica,326
+100772,Elena,Vargas López,56,Puno,188
+100373,Pablo,Flores Morales,46,Arequipa,878
+100723,José Manuel,Paredes Chávez,25,Ica,422
+100401,Elena,Romero Castillo,35,Puno,248
+100079,Carmen,Rojas Huamán,28,Tacna,867
+100538,Miguel,Garrido Romero,42,Cusco,274
+100576,Andrea,Vega Salazar,23,Lima,192
+100549,Diego,Díaz Rojas,60,Arequipa,979
+100711,Juan Carlos,Rojas Rivera,42,Lima,764
+100042,Pablo,Rivera Flores,44,Puno,937
+100886,Lucía,Romero Huamán,54,Puno,477
+100633,Miguel,Pérez Sánchez,64,Ica,903
+100859,Pablo,Chávez Quispe,78,Ayacucho,936
+100140,Diego,Aguilar Huamán,70,Cusco,576
+100386,Lucía,Campos López,20,Arequipa,566
+100457,Elena,Pérez López,43,Ayacucho,235
+100933,Andrea,Silva Reyes,49,Tacna,563
+100814,Valeria,Sánchez Medina,80,Tacna,471
+100141,Rosa,Campos Paredes,63,Andahuaylas,143
+100625,Pablo,Mendoza Rivera,25,Ica,34
+100321,Pedro Luis,Reyes Vega,24,Cusco,422
+100709,José Manuel,Reyes Ramos,47,Lima,724
+100458,José Manuel,García Rojas,82,Tacna,382
+100874,María Elena,Salazar Ramos,79,Tacna,16
+100327,Juan Carlos,Romero Romero,70,Cusco,17
+100127,Carmen,Romero Pérez,20,Ica,832
+100133,Elena,Paredes Rivera,40,Lima,940
+100818,Ana Lucía,Castillo López,48,Abancay,634
+100398,Carmen,Reyes Aguilar,52,Puno,80
+100916,Miguel,Torres Chávez,49,Abancay,307
+100994,Pedro Luis,Ramos Morales,22,Lima,415
+100416,Andrea,Torres Romero,78,Cusco,652
+100596,Juan Carlos,Cruz Mendoza,28,Tacna,865
+100259,Elena,Ramos Paredes,60,Huancayo,1000
+100314,Ana Lucía,Soto Castillo,23,Abancay,216
+100410,Pablo,Sánchez Garay,27,Arequipa,920
+100163,María Elena,Mendoza Rivera,58,Cusco,984
+100305,Diego,Silva López,68,Lima,306
+100287,Rosa,Silva Flores,67,Ica,339
+100645,Andrea,Medina Campos,35,Lima,512
+100636,Miguel,Garay Quispe,73,Abancay,858
+100354,Pedro Luis,Huamán Salazar,68,Ayacucho,30
+100069,Carmen,Paredes Chávez,80,Abancay,364
+100679,Andrea,Vargas Mendoza,66,Lima,790
+100834,Luis,Paredes Flores,27,Lima,274
+100936,José Manuel,Torres Cruz,37,Puno,324
+100680,Miguel,Quispe Garrido,18,Arequipa,455
+100720,Miguel,Medina Sánchez,31,Andahuaylas,89
+100238,Rosa,Vargas Chávez,83,Puno,105
+100266,Juan Carlos,Garrido Aguilar,29,Huancayo,612
+100091,Valeria,Morales Torres,19,Arequipa,423
+100836,Andrea,Medina Garrido,49,Huancayo,533
+100863,Rosa,Vega Torres,39,Andahuaylas,275
+100055,Luis,Sánchez Díaz,36,Lima,171
+100658,Elena,Sánchez Vargas,56,Tacna,801
+100944,Pedro Luis,Aguilar Sánchez,49,Tacna,608
+100407,Diego,Chávez Quispe,35,Arequipa,6
+100381,Andrea,Huamán Reyes,66,Ayacucho,450
+100125,Valeria,Vargas Reyes,35,Arequipa,328
+100492,Diego,Díaz Huamán,40,Puno,991
+100803,Valeria,Pérez Campos,80,Huancayo,800
+100901,Lucía,Huamán Torres,53,Puno,373
+100431,Ana Lucía,Rivera Silva,43,Huancayo,558
+100946,Rosa,Vega Medina,21,Tacna,965
+100704,Diego,Chávez Paredes,55,Lima,838
+100295,Elena,Vega Díaz,35,Arequipa,247
+100879,Carmen,Vega López,72,Puno,75
+100213,Sofía,Salazar Díaz,69,Ica,518
+100919,Elena,Romero Garay,64,Ica,608
+100038,Pedro Luis,Quispe Medina,49,Ayacucho,170
+100861,María Elena,Silva Ramos,69,Ayacucho,988
+100899,Elena,Quispe García,30,Arequipa,227
+100126,Lucía,Chávez Aguilar,68,Tacna,790
+100024,José Manuel,Aguilar García,79,Lima,302
+100840,Elena,Rivera Garrido,32,Andahuaylas,356
+100977,Luis,Huamán Chávez,44,Ica,494
+100102,Miguel,Díaz Quispe,74,Tacna,326
+100116,Pedro Luis,Pérez Garay,32,Cusco,869
+100436,Valeria,Ramos Quispe,39,Abancay,528
+100951,Rosa,Romero Mendoza,60,Ica,436
+100121,Sofía,Flores Paredes,69,Andahuaylas,190
+100385,Elena,Torres García,43,Tacna,606
+100048,Elena,Torres García,45,Abancay,285
+100172,Pedro Luis,Silva Quispe,41,Ayacucho,333
+100318,Diego,Chávez Quispe,51,Tacna,540
+100325,Valeria,Salazar Torres,68,Huancayo,116
+100881,Miguel,Aguilar Morales,76,Huancayo,176
+100264,Luis,Rivera Salazar,28,Andahuaylas,320
+100146,Ana Lucía,Flores Pérez,32,Andahuaylas,382
+100044,José Manuel,Castillo Torres,71,Huancayo,141
+100505,Andrea,Vargas Mendoza,80,Ica,710
+100087,Rosa,Romero Mendoza,80,Arequipa,143
+100377,Rosa,Huamán Reyes,75,Huancayo,54
+100531,Miguel,García Díaz,35,Abancay,834
+100985,Andrea,Romero Castillo,81,Puno,701
+100852,Pablo,Vargas Cruz,74,Tacna,171
+100346,Pedro Luis,Silva García,46,Arequipa,33
+100404,Carmen,Flores Romero,54,Andahuaylas,799
+100227,Sofía,Silva Campos,81,Ica,523
+100988,Ana Lucía,Silva Quispe,52,Ica,843
+100165,Miguel,Romero Reyes,23,Tacna,559
+100336,Diego,Vargas Quispe,49,Arequipa,895
+100601,María Elena,Chávez Sánchez,62,Lima,449
+100917,Ana Lucía,Medina Paredes,48,Abancay,830
+100473,Miguel,Morales Cruz,72,Andahuaylas,630
+100448,José Manuel,Paredes Rojas,44,Cusco,583
+100108,Miguel,Romero Sánchez,39,Ayacucho,720
+100857,Luis,Pérez Silva,52,Ica,921
+100156,Ana Lucía,López Medina,70,Cusco,283
+100459,José Manuel,Cruz Morales,34,Abancay,149
+100281,Valeria,Reyes Flores,68,Tacna,145
+100208,Carmen,Ramos Vargas,66,Tacna,77
+100155,Pedro Luis,Torres Castillo,53,Ayacucho,465
+100588,Pablo,Huamán Silva,18,Lima,748
+100758,Sofía,Ramos Vega,63,Lima,814
+100986,Andrea,Rojas Vargas,45,Tacna,274
+100384,Valeria,Reyes Pérez,61,Ica,591
+100802,José Manuel,Silva Morales,80,Ayacucho,915
+100649,María Elena,Garay Quispe,76,Cusco,127
+100807,Rosa,Chávez Chávez,18,Puno,207
+100537,José Manuel,Soto Ramos,56,Andahuaylas,895
+100504,Carmen,Garrido Ramos,64,Arequipa,84
+100738,Miguel,Vega Soto,39,Cusco,405
+100560,Luis,Campos Cruz,47,Puno,671
+100545,Pedro Luis,Cruz Quispe,18,Abancay,488
+100357,Pedro Luis,López Silva,46,Ica,696
+100207,Sofía,García García,61,Lima,880
+100889,Elena,Cruz López,79,Lima,234
+100612,Andrea,Garrido Campos,31,Lima,320
+100712,Miguel,Soto Pérez,35,Puno,792
+100532,José Manuel,Ramos Vega,36,Lima,543
+100260,Juan Carlos,Salazar Ramos,39,Tacna,359
+100154,Diego,Ramos Campos,37,Puno,630
+100853,Sofía,Morales Rojas,29,Lima,143
+100064,Ana Lucía,Silva Campos,67,Ayacucho,986
+100435,Elena,Huamán Paredes,35,Abancay,283
+100340,Pedro Luis,Flores Romero,54,Cusco,868
+100514,Luis,Rojas Castillo,83,Abancay,765
+100749,Andrea,Pérez Ramos,24,Abancay,506
+100488,Andrea,Quispe Flores,81,Huancayo,72
+100525,Juan Carlos,Aguilar Rivera,58,Andahuaylas,396
+100894,Elena,Aguilar Romero,40,Tacna,977
+100953,Pedro Luis,García Silva,26,Cusco,268
+100187,Diego,Garay Rivera,25,Puno,518
+100674,Luis,Ramos Cruz,82,Puno,433
+100344,Andrea,Garrido Ramos,37,Arequipa,85
+100378,Luis,Garrido Castillo,44,Andahuaylas,549
+100904,Valeria,Torres Silva,26,Arequipa,715
+100369,Elena,Campos Morales,48,Cusco,250
+100569,Pedro Luis,Rivera Vargas,32,Tacna,626
+100276,María Elena,Pérez Vega,40,Lima,12
+100691,José Manuel,Cruz García,38,Tacna,975
+100267,Miguel,Castillo Castillo,51,Andahuaylas,380
+100783,José Manuel,Campos Medina,52,Lima,789
+100938,Juan Carlos,Huamán Paredes,72,Arequipa,536
+100534,Pedro Luis,Sánchez Cruz,27,Tacna,466
+100023,Miguel,Garay Díaz,39,Ayacucho,161
+100543,Carmen,Medina Quispe,32,Abancay,758
+100098,Juan Carlos,Garay Morales,19,Abancay,47
+100296,Pablo,Aguilar Torres,37,Andahuaylas,953
+100461,María Elena,Romero Paredes,71,Abancay,329
+100198,Lucía,Vargas Rivera,58,Arequipa,845
+100708,Pedro Luis,Silva Aguilar,33,Ica,689
+100262,María Elena,Mendoza Flores,84,Cusco,976
+100311,Andrea,Garrido Soto,77,Arequipa,792
+100980,Luis,Huamán Garrido,76,Cusco,377
+100161,Diego,Pérez Silva,56,Huancayo,248
+100403,Sofía,Aguilar Silva,81,Abancay,750
+100540,Lucía,López García,70,Cusco,238
+100177,Miguel,Ramos Reyes,19,Ayacucho,1
+100727,Andrea,Morales Campos,57,Lima,210
+100794,Lucía,Vargas Díaz,25,Andahuaylas,728
+100819,Carmen,Garrido Garay,47,Ica,422
+100779,Miguel,Chávez Campos,28,Huancayo,97
+100757,José Manuel,Ramos Reyes,68,Lima,606
+100298,María Elena,Vargas Vega,34,Abancay,298
+100092,Carmen,Morales Huamán,68,Ayacucho,325
+100930,Sofía,Sánchez Flores,27,Abancay,139
+100450,Ana Lucía,López Quispe,39,Tacna,477
+100646,Valeria,Vargas Quispe,63,Abancay,462
+100015,Luis,Chávez Sánchez,33,Lima,161
+100481,Luis,Reyes Cruz,23,Abancay,855
+100997,Valeria,López Garrido,49,Ayacucho,405
+100869,María Elena,Vega Pérez,51,Andahuaylas,31
+100432,Andrea,Morales Chávez,49,Lima,473
+100696,Ana Lucía,Paredes Paredes,35,Lima,12
+100503,María Elena,Reyes Medina,46,Andahuaylas,202
+100261,Andrea,Aguilar Vega,28,Huancayo,600
+100329,Carmen,Rivera Reyes,27,Cusco,66
+100180,Diego,Soto Ramos,74,Andahuaylas,94
+100565,Valeria,Quispe Garay,77,Cusco,172
+100396,Elena,Reyes Campos,68,Tacna,30
+100496,Andrea,Vega Vargas,40,Ayacucho,219
+100036,Rosa,Sánchez Sánchez,75,Andahuaylas,35
+100443,Lucía,Ramos Pérez,81,Puno,903
+100928,Pablo,Garay Garrido,53,Puno,140
+100660,Elena,Rojas Ramos,85,Abancay,645
+100637,Juan Carlos,Torres Paredes,63,Tacna,557
+100099,Pablo,Aguilar Rivera,82,Ayacucho,397
+100338,Carmen,Mendoza García,58,Huancayo,224
+100013,Juan Carlos,Soto Paredes,53,Cusco,828
+100685,Pablo,Castillo Aguilar,47,Andahuaylas,102
+100117,Lucía,Vega Flores,52,Ica,835
+100447,María Elena,Medina Flores,67,Ayacucho,957
+100408,Rosa,Mendoza Flores,58,Ayacucho,935
+100816,Juan Carlos,Cruz Cruz,63,Huancayo,577
+100313,José Manuel,Silva Rojas,81,Ica,316
+100359,Rosa,Díaz Garay,29,Cusco,238
+100472,Lucía,García Castillo,79,Cusco,339
+100205,Diego,Paredes López,61,Andahuaylas,940
+100228,Valeria,Garay García,36,Huancayo,721
+100482,José Manuel,Medina Quispe,85,Ayacucho,983
+100040,Pedro Luis,Aguilar Cruz,68,Huancayo,103
+100392,Valeria,Pérez Huamán,35,Andahuaylas,749
+100111,Elena,Paredes Ramos,80,Ayacucho,178
+100833,Miguel,Flores Vega,40,Puno,314
+100813,Luis,López Mendoza,18,Huancayo,400
+100963,María Elena,Mendoza Salazar,58,Huancayo,226
+100422,Ana Lucía,Rivera Díaz,36,Ayacucho,763
+100341,Pedro Luis,Flores Aguilar,58,Andahuaylas,651
+100184,Pedro Luis,Reyes Cruz,60,Tacna,11
+100998,Carmen,Rojas Flores,26,Ayacucho,262
+100423,Ana Lucía,Campos García,24,Puno,448
+100182,Elena,Mendoza Soto,70,Tacna,902
+100905,Andrea,Aguilar Romero,66,Lima,848
+100862,Pablo,Paredes Morales,46,Andahuaylas,462
+100650,Pedro Luis,Paredes Morales,22,Arequipa,20
+100746,Valeria,Sánchez Quispe,27,Ayacucho,174
+100701,Andrea,Mendoza Campos,27,Ica,964
+100106,Pedro Luis,Huamán Salazar,79,Cusco,441
+100920,Rosa,Salazar Soto,73,Andahuaylas,54
+100652,Ana Lucía,Huamán Rojas,42,Puno,713
+100367,Carmen,Vega Pérez,56,Abancay,98
+100620,María Elena,Torres Silva,80,Andahuaylas,55
+100906,Miguel,García Vargas,29,Arequipa,843
+100316,Pablo,Rojas Quispe,21,Abancay,174
+100043,Luis,Garrido Díaz,32,Arequipa,803
+100131,Andrea,Díaz Díaz,51,Lima,657
+100441,Andrea,Mendoza Aguilar,66,Ayacucho,191
+100152,Sofía,Garay Sánchez,74,Tacna,269
+100589,Lucía,Reyes Sánchez,25,Andahuaylas,770
+100037,Ana Lucía,Garrido Vega,62,Ica,423
+100153,Lucía,Romero Garay,67,Ica,428
+100677,Pablo,Silva Soto,48,Tacna,306
+100961,Pedro Luis,Torres Soto,22,Ica,584
+100602,José Manuel,Quispe Medina,75,Andahuaylas,971
+100438,Rosa,Rojas Paredes,42,Andahuaylas,43
+100453,Elena,Garrido Vega,73,Abancay,842
+100786,José Manuel,Reyes Salazar,51,Ayacucho,932
+100269,Pedro Luis,Garrido Torres,68,Ica,333
+100134,Carmen,Castillo Chávez,19,Huancayo,601
+100342,Elena,Quispe Vargas,37,Andahuaylas,580
+100804,Ana Lucía,Rivera Quispe,30,Arequipa,888
+100046,Miguel,Soto Vargas,51,Puno,670
+100284,Pablo,Silva Salazar,78,Cusco,176
+100653,Carmen,Torres López,69,Cusco,405
+100949,Valeria,Cruz Flores,24,Tacna,942
+100053,Carmen,Soto Aguilar,20,Ayacucho,837
+100822,Luis,Pérez Sánchez,80,Lima,995
+100780,Lucía,López Pérez,74,Ayacucho,275
+100978,Elena,Salazar Ramos,29,Abancay,452
+100600,Diego,Rivera Reyes,70,Tacna,777
+100209,Miguel,Reyes Garay,83,Andahuaylas,67
+100352,Luis,Cruz Castillo,69,Andahuaylas,799
+100216,Juan Carlos,Mendoza Rojas,43,Cusco,255
+100289,María Elena,Chávez Garay,64,Abancay,280
+100279,Miguel,Reyes Chávez,82,Puno,650
+100954,Ana Lucía,Vega García,48,Ayacucho,500
+100821,Sofía,Mendoza Morales,78,Huancayo,564
+100110,Miguel,Aguilar Mendoza,51,Lima,291
+100119,Juan Carlos,Torres Garay,38,Huancayo,798
+100942,Diego,Morales Flores,46,Abancay,275
+100138,Elena,Castillo García,19,Tacna,933
+100107,José Manuel,Ramos Mendoza,19,Abancay,258
+100307,Luis,Cruz Cruz,53,Puno,916
+100973,Andrea,Morales Aguilar,76,Arequipa,223
+100009,Sofía,Pérez Vega,84,Huancayo,406
+100823,Ana Lucía,García Castillo,65,Ica,662
+100310,Luis,Pérez Vega,31,Tacna,65
+100557,Valeria,Sánchez Ramos,59,Arequipa,267
+100744,Luis,Rojas López,84,Abancay,921
+100635,María Elena,Paredes Morales,69,Ayacucho,697
+100292,José Manuel,Campos García,81,Arequipa,265
+100379,Elena,Torres Torres,22,Huancayo,725
+100890,Diego,Huamán Campos,46,Ica,653
+100630,Pablo,Rivera Vega,63,Ica,307
+100358,Rosa,Reyes Vega,41,Arequipa,99
+100713,Pablo,López Campos,51,Ica,781
+100621,Rosa,Vega Soto,60,Lima,227
+100519,Miguel,Flores Campos,57,Puno,807
+100663,Valeria,Aguilar Sánchez,55,Tacna,871
+100551,Ana Lucía,Díaz Garay,27,Tacna,910
+100076,Diego,Castillo Quispe,66,Ica,305
+100103,Elena,Garay Morales,37,Andahuaylas,205
+100577,Valeria,Vargas Silva,76,Andahuaylas,323
+100858,Rosa,Medina Garrido,80,Ayacucho,646
+100010,Rosa,Huamán Ramos,25,Cusco,462
+100075,Carmen,Rojas Medina,39,Huancayo,782
+100952,Rosa,Díaz Paredes,29,Andahuaylas,629
+100469,Elena,Ramos Vargas,69,Puno,988
+100308,Pablo,Torres García,22,Ica,204
+100135,Miguel,García Soto,59,Ica,195
+100860,Juan Carlos,Vega García,49,Abancay,710
+100885,Miguel,Pérez López,31,Puno,515
+100245,Luis,Mendoza Garrido,23,Arequipa,971
+100642,Luis,Chávez Campos,84,Huancayo,536
+100210,Valeria,Vargas Soto,35,Ayacucho,923
+100268,Pablo,Aguilar Medina,42,Andahuaylas,970
+100871,Andrea,García Flores,46,Andahuaylas,216
+100536,Juan Carlos,Silva Castillo,39,Lima,375
+100579,María Elena,Torres Soto,50,Ica,638
+100846,María Elena,Salazar Garay,31,Cusco,49
+100969,Ana Lucía,Vargas Chávez,66,Lima,560
+100084,Carmen,Díaz Cruz,37,Abancay,711
+100041,Juan Carlos,Pérez Vargas,30,Ica,276
+100609,José Manuel,Vargas Reyes,31,Ica,736
+100593,Ana Lucía,Pérez Quispe,31,Tacna,203
+100854,Diego,Medina Sánchez,84,Abancay,366
+100584,Elena,Pérez Mendoza,23,Ica,508
+100123,Diego,Cruz Rivera,79,Ayacucho,240
+100414,Juan Carlos,García Vega,29,Lima,855
+100241,Pablo,López Garrido,83,Lima,740
+100724,Ana Lucía,Soto Sánchez,47,Tacna,1000
+100610,Luis,Sánchez Chávez,24,Lima,832
+100767,Rosa,Morales Garay,55,Ayacucho,820
+100191,Valeria,Vargas Campos,32,Lima,871
+100083,María Elena,García Morales,35,Andahuaylas,336
+100521,Miguel,Soto Chávez,52,Lima,381
+100877,Valeria,Mendoza Quispe,69,Puno,985
+100806,Sofía,Sánchez Reyes,67,Tacna,819
+100784,Elena,Ramos Soto,39,Lima,135
+100515,María Elena,Morales Mendoza,31,Puno,933
+100489,Pablo,Paredes Silva,74,Andahuaylas,625
+100848,Andrea,Medina Aguilar,21,Andahuaylas,494
+100673,Pablo,Quispe Soto,70,Tacna,47
+100059,Pedro Luis,Sánchez Ramos,58,Cusco,721
+100322,Lucía,Vega Morales,61,Ica,535
+100692,Ana Lucía,Vargas Vega,49,Tacna,354
+100556,Andrea,López Reyes,24,Cusco,658
+100594,Rosa,Castillo Morales,78,Tacna,890
+100838,Rosa,Garrido Medina,80,Ayacucho,246
+100223,Valeria,Sánchez Garay,82,Abancay,563
+100304,Andrea,Torres Reyes,48,Lima,470
+100717,Sofía,Paredes Silva,75,Lima,877
+100159,Pablo,Chávez Huamán,33,Tacna,763
+100499,Juan Carlos,Quispe Torres,70,Cusco,570
+100570,Juan Carlos,Reyes Garrido,56,Ica,575
+100898,Diego,Ramos Vega,76,Ayacucho,372
+100293,María Elena,Reyes Flores,76,Ayacucho,573
+100466,Pablo,Cruz Vega,64,Tacna,116
+100989,Ana Lucía,Medina Vega,46,Cusco,349
+100400,Miguel,Reyes Ramos,55,Ica,534
+100003,Miguel,Cruz Quispe,23,Andahuaylas,504
+100887,José Manuel,Reyes Cruz,70,Lima,260
+100169,Diego,Rojas Quispe,68,Abancay,468
+100726,Diego,Cruz Huamán,31,Puno,47
+100870,Ana Lucía,Medina Soto,75,Tacna,674
+100219,José Manuel,Díaz García,85,Cusco,566
+100493,Elena,Reyes Silva,79,Ica,799
+100716,Rosa,Cruz Silva,40,Andahuaylas,106
+100752,Andrea,Vega Salazar,59,Ica,902
+100171,Andrea,Vargas Salazar,49,Arequipa,407
+100243,Valeria,Pérez Chávez,35,Andahuaylas,422
+100981,Luis,Reyes Cruz,58,Ica,647
+100016,Diego,Rojas Rojas,55,Ayacucho,943
+100554,José Manuel,Cruz Ramos,40,Ica,555
+100668,Valeria,Cruz Quispe,63,Ica,491
+100052,Elena,Vega Campos,54,Puno,827
+100990,Juan Carlos,Castillo Quispe,21,Puno,148
+100564,María Elena,Vega Garay,43,Arequipa,768
+100454,Rosa,Pérez Vega,50,Andahuaylas,859
+100078,María Elena,Cruz Paredes,55,Abancay,771
+100256,María Elena,Aguilar Reyes,75,Lima,630
+100913,Lucía,Campos Ramos,67,Abancay,523
+100718,Luis,Cruz Vega,24,Puno,396
+100188,Elena,Paredes Vega,58,Ica,55
+100830,Juan Carlos,Campos Sánchez,43,Huancayo,889
+100144,Sofía,Reyes Flores,65,Huancayo,559
+100967,Diego,Medina Campos,42,Arequipa,459
+100815,Rosa,Vega Garrido,41,Andahuaylas,752
+100706,Ana Lucía,Torres Garay,72,Arequipa,569
+100924,Carmen,López Mendoza,50,Cusco,338
+100255,Sofía,Cruz Rivera,37,Cusco,157
+100112,Valeria,Salazar Garay,56,Tacna,808
+100348,Miguel,Garrido Paredes,58,Ica,225
+100413,Rosa,Castillo Garrido,82,Andahuaylas,425
+100063,Andrea,Garrido Aguilar,46,Abancay,679
+100101,Valeria,Huamán Aguilar,55,Abancay,973
+100662,Pablo,Romero Reyes,19,Lima,684
+100670,Miguel,Chávez Flores,49,Cusco,698
+100690,Valeria,Torres Rivera,32,Puno,262
+100056,Luis,García Rivera,84,Ayacucho,526
+100479,Sofía,Díaz Garay,55,Abancay,328
+100421,Pedro Luis,Quispe Mendoza,18,Lima,215
+100756,Diego,Morales Vega,72,Lima,210
+100363,Elena,Ramos Reyes,27,Andahuaylas,24
+100442,Sofía,Cruz Huamán,22,Lima,75
+100675,María Elena,Mendoza Paredes,50,Ica,72
+100947,Lucía,Rivera Sánchez,70,Puno,461
+100097,Andrea,Vargas Huamán,20,Puno,689
+100195,Ana Lucía,Romero García,26,Huancayo,46
+100417,Pedro Luis,Aguilar Rivera,82,Lima,296
+100710,Luis,Salazar Garrido,54,Tacna,390
+100249,Andrea,Reyes Vega,21,Tacna,160
+100485,Lucía,López Campos,68,Ica,302
+100591,José Manuel,Pérez Vega,65,Cusco,566
+100585,José Manuel,Quispe Garay,18,Huancayo,610
+100136,Andrea,Romero Romero,28,Arequipa,215
+100754,Miguel,Rojas Vargas,83,Andahuaylas,164
+100220,Rosa,Flores Salazar,50,Abancay,117
+100768,Rosa,Vega Paredes,24,Ica,472
+100686,Pedro Luis,Pérez Vega,26,Arequipa,100
+100286,Diego,Campos Silva,80,Ayacucho,365
+100244,José Manuel,Vega Ramos,48,Lima,291
+100527,Pedro Luis,Soto Rojas,58,Tacna,461
+100729,Valeria,Salazar Vega,57,Huancayo,156
+100339,Miguel,Paredes Huamán,72,Andahuaylas,4
+100873,Valeria,Flores Paredes,46,Puno,283
+100070,Miguel,López Vega,60,Tacna,473
+100875,Sofía,Aguilar Medina,57,Tacna,564
+100061,Ana Lucía,Mendoza Ramos,28,Arequipa,879
+100647,José Manuel,Soto Romero,43,Arequipa,751
+100725,Pedro Luis,Campos Garrido,20,Ica,646
+100073,Juan Carlos,Reyes Silva,69,Huancayo,217
+100008,María Elena,Romero Sánchez,78,Andahuaylas,374
+100968,Andrea,Flores Soto,55,Andahuaylas,475
+100735,Pedro Luis,Torres Aguilar,82,Cusco,678
+100236,Lucía,Morales Paredes,39,Ica,143
+100568,Sofía,Mendoza Mendoza,36,Tacna,961
+100603,Miguel,Garay Flores,80,Abancay,64
+100022,Carmen,Aguilar Flores,23,Abancay,530
+100347,Miguel,Torres Díaz,76,Cusco,40
+100828,Valeria,Quispe Cruz,84,Arequipa,854
+100231,Carmen,Silva Romero,40,Puno,669
+100254,Andrea,Aguilar Silva,27,Ica,257
+100124,Andrea,Rivera Flores,84,Puno,361
+100463,Miguel,Díaz Paredes,79,Huancayo,6
+100530,José Manuel,Chávez Mendoza,47,Lima,526
+100449,Carmen,Rojas López,41,Andahuaylas,370
+100832,Ana Lucía,Vega Flores,71,Ayacucho,737
+100972,Ana Lucía,Díaz Vega,79,Tacna,215
+100688,Rosa,Ramos Reyes,70,Cusco,249
+100845,María Elena,López Silva,38,Andahuaylas,644
+100320,María Elena,Soto Silva,36,Cusco,170
+100731,Carmen,Rivera Mendoza,84,Puno,613
+100206,Juan Carlos,Soto Campos,54,Lima,221
+100707,Sofía,Salazar Díaz,79,Andahuaylas,224
+100939,Elena,Salazar López,41,Huancayo,675
+100785,Carmen,Mendoza Campos,61,Tacna,610
+100867,Pedro Luis,Flores Torres,67,Andahuaylas,111
+100434,Juan Carlos,Rojas Castillo,82,Puno,846
+100622,José Manuel,Salazar Quispe,40,Tacna,923
+100541,María Elena,Soto Paredes,82,Lima,95
+100856,Pablo,Vega López,18,Puno,534
+100170,Elena,Aguilar Morales,23,Ica,439
+100563,Lucía,Paredes Díaz,66,Ayacucho,603
+100487,Ana Lucía,Vargas López,50,Tacna,784
+100676,Lucía,Rivera Morales,28,Arequipa,612
+100132,Elena,Sánchez Rojas,18,Cusco,591
+100129,Ana Lucía,Castillo García,66,Abancay,704
+100546,Valeria,Vargas Aguilar,31,Andahuaylas,436
+100071,Carmen,Sánchez Morales,72,Huancayo,374
+100498,Carmen,Vega Torres,44,Puno,565
+100750,Pablo,Mendoza Aguilar,79,Arequipa,314
+100088,Miguel,Medina Cruz,68,Andahuaylas,875
+100934,Ana Lucía,Campos Flores,75,Andahuaylas,102
+100866,Diego,Castillo Torres,61,Ica,628
+100247,María Elena,Mendoza Torres,18,Lima,843
+100060,José Manuel,Díaz Rivera,73,Lima,65
+100246,Carmen,Flores Aguilar,28,Huancayo,38
+100315,Andrea,Rivera Torres,84,Arequipa,728
+100372,María Elena,Medina Reyes,40,Tacna,449
+100809,Juan Carlos,Rojas Morales,84,Arequipa,199
+100020,María Elena,Paredes Salazar,83,Ica,715
+100501,Lucía,Salazar Mendoza,22,Ayacucho,244
+100332,Juan Carlos,Mendoza Garrido,53,Puno,361
+100614,Andrea,Torres Silva,43,Ica,15
+100001,Pedro Luis,Rivera Garrido,54,Ica,936
+100544,Miguel,Aguilar Reyes,53,Abancay,620
+100553,Diego,Chávez Rivera,69,Huancayo,4
+100166,Carmen,Mendoza Vargas,82,Lima,572
+100799,Pedro Luis,Castillo Pérez,61,Lima,822
+100383,Carmen,Soto Romero,50,Tacna,989
+100835,Andrea,Silva Díaz,49,Ayacucho,984
+100974,Sofía,Vega Chávez,21,Tacna,119
+100895,Carmen,Garrido Torres,46,Abancay,819
+100797,Valeria,Vargas Aguilar,84,Ica,9
+101000,Carmen,Flores Pérez,29,Puno,689
+100306,Valeria,Garrido Romero,40,Tacna,321
+100641,Miguel,Rojas Soto,52,Andahuaylas,969
+100109,Diego,Díaz Campos,43,Abancay,753
+100520,Lucía,Morales Sánchez,44,Abancay,207
+100183,Lucía,Reyes Salazar,63,Andahuaylas,797
+100781,Ana Lucía,Quispe Rivera,28,Tacna,628
+100513,Juan Carlos,Medina Morales,23,Tacna,380
+100931,Valeria,Díaz Soto,53,Tacna,187
+100737,Carmen,Torres Flores,34,Cusco,538
+100740,Elena,Díaz Romero,22,Ica,355
+100004,Andrea,Morales Vega,40,Tacna,999
+100909,Ana Lucía,Cruz Castillo,76,Ayacucho,705
+100162,Juan Carlos,García Vega,44,Puno,594
+100446,Ana Lucía,Huamán Aguilar,51,Andahuaylas,561
+100932,Carmen,Flores Sánchez,78,Huancayo,351
+100999,Miguel,Mendoza Díaz,72,Abancay,429
+100956,Miguel,Aguilar Morales,69,Arequipa,461
+100657,Rosa,Silva López,47,Lima,738
+100788,Carmen,Paredes Flores,73,Puno,200
+100900,José Manuel,Paredes Campos,37,Tacna,825
+100769,Juan Carlos,Mendoza Vargas,81,Andahuaylas,914
+100937,Valeria,Paredes Díaz,56,Arequipa,575
+100699,María Elena,Torres Quispe,38,Cusco,220
+100118,Carmen,Díaz Reyes,30,Tacna,762
+100739,Valeria,Sánchez Aguilar,64,Ica,570
+100831,Carmen,Aguilar García,70,Lima,359
+100012,Diego,Silva Silva,40,Arequipa,363
+100567,Valeria,Vega Castillo,80,Tacna,910
+100258,Pedro Luis,Torres Salazar,54,Tacna,646
+100542,José Manuel,Morales Mendoza,61,Puno,646
+100480,Andrea,Morales Rivera,27,Lima,165
+100964,Valeria,Flores Huamán,58,Arequipa,727
+100391,Carmen,Salazar Ramos,68,Arequipa,908
+100395,Sofía,Medina Morales,64,Huancayo,533
+100066,Sofía,Vargas Mendoza,41,Cusco,128
+100611,Lucía,Vega Sánchez,28,Abancay,170
+100957,Andrea,Quispe Quispe,26,Tacna,561
+100697,María Elena,García Medina,68,Ica,783
+100812,Pedro Luis,Quispe Sánchez,37,Lima,670
+100959,Andrea,Pérez Flores,49,Arequipa,453
+100643,José Manuel,López Castillo,39,Cusco,35
+100157,Miguel,Morales Rivera,59,Tacna,478
+100113,Carmen,Romero Chávez,35,Ica,181
+100049,Sofía,Ramos Campos,73,Ica,655
+100774,Luis,Rivera Aguilar,79,Ica,232
+100094,Pedro Luis,Chávez Pérez,64,Puno,266
+100506,José Manuel,Pérez García,18,Ica,834
+100522,José Manuel,Aguilar Pérez,78,Ica,8
+100142,Pablo,Medina Díaz,56,Cusco,784
+100882,Elena,Paredes Pérez,47,Cusco,561
+100926,Miguel,Rojas Vargas,73,Puno,255
+100409,Rosa,Cruz Campos,67,Puno,225
+100598,Carmen,Garrido Vargas,48,Ica,782
+100439,Carmen,Pérez Ramos,52,Puno,192
+100599,Pedro Luis,Mendoza López,55,Lima,652
+100765,Sofía,Salazar Chávez,52,Huancayo,503
+100270,Diego,Huamán García,37,Cusco,992
+100552,Juan Carlos,Mendoza Quispe,54,Arequipa,128
+100975,Sofía,Campos García,47,Lima,154
+100763,Juan Carlos,Díaz Rojas,61,Puno,319
+100253,Pablo,Aguilar Chávez,22,Ayacucho,82
+100993,José Manuel,Garay Sánchez,68,Lima,556
+100272,Pablo,Mendoza Rojas,50,Puno,848
+100147,Juan Carlos,Quispe Medina,49,Puno,789
+100470,Sofía,Flores Campos,22,Abancay,471
+100659,Ana Lucía,Castillo Vega,44,Tacna,398
+100406,Luis,Rivera Huamán,38,Cusco,762
+100512,Ana Lucía,Sánchez Díaz,56,Abancay,369
+100672,María Elena,Morales Vega,45,Lima,241
+100218,Elena,Huamán García,39,Arequipa,598
+100323,Ana Lucía,Torres Paredes,49,Cusco,992
+100736,María Elena,Silva Paredes,78,Huancayo,158
+100581,Miguel,Medina Garrido,49,Andahuaylas,511
+100217,Pedro Luis,Vega Salazar,61,Cusco,61
+100068,Miguel,Ramos López,31,Andahuaylas,499
+100275,Lucía,Huamán Romero,62,Tacna,750
+100411,Diego,García Cruz,66,Ayacucho,741
+100324,José Manuel,Sánchez Soto,23,Tacna,723
+100825,Sofía,Romero Pérez,80,Abancay,580
+100983,Rosa,Romero Aguilar,59,Tacna,281
+100842,Rosa,Garrido Castillo,37,Tacna,302
+100235,Carmen,Romero Aguilar,76,Cusco,794
+100058,Andrea,Campos Mendoza,20,Huancayo,877
+100795,Miguel,Medina Salazar,48,Ayacucho,738
+100787,Pedro Luis,Vega Romero,67,Abancay,536
+100864,Pablo,Medina Romero,37,Huancayo,289
+100333,Valeria,Vargas Ramos,59,Lima,98
+100702,Pedro Luis,Garay Reyes,34,Andahuaylas,894
+100225,María Elena,Rojas Quispe,80,Abancay,101
+100571,María Elena,Silva Ramos,67,Tacna,538
+100705,Carmen,Garay Aguilar,46,Huancayo,735
+100656,Pedro Luis,García Rivera,44,Tacna,950
+100277,Pedro Luis,Chávez Paredes,25,Ayacucho,571
+100389,Elena,Reyes Aguilar,25,Huancayo,272
+100474,María Elena,Campos Garrido,56,Lima,967
+100168,Diego,Castillo Quispe,30,Abancay,544
+100995,Andrea,Rojas Rojas,85,Abancay,583
+100747,Rosa,Romero Campos,71,Lima,784
+100547,Miguel,Vega Chávez,72,Lima,170
+100176,Rosa,Romero Torres,82,Ayacucho,673
+100908,Rosa,Romero Salazar,74,Ayacucho,924
+100624,Valeria,Romero Huamán,65,Puno,782
+100074,Elena,Reyes Campos,59,Huancayo,246
+100664,Diego,Torres Medina,50,Ayacucho,984
+100700,Sofía,Chávez Torres,18,Cusco,291
+100971,Juan Carlos,Castillo López,56,Cusco,307
+100274,Lucía,Rojas Morales,58,Cusco,790
+100687,Carmen,Rivera Romero,83,Ica,584
+100215,José Manuel,Quispe Garay,76,Ayacucho,159
+100364,José Manuel,Sánchez Aguilar,49,Abancay,262
+100380,Luis,Garrido Silva,69,Huancayo,939
+100167,Diego,Campos Garrido,59,Tacna,177
+100374,Pablo,Reyes Soto,30,Huancayo,657
+100855,Luis,Garay Campos,66,Lima,798
+100651,María Elena,Rivera Medina,60,Ayacucho,900
+100465,Elena,Vargas Rivera,33,Abancay,765
+100955,Juan Carlos,Ramos Medina,66,Cusco,312
+100948,María Elena,Huamán Romero,37,Ayacucho,514
+100104,Lucía,López Garay,68,Tacna,770
+100888,Pedro Luis,Flores Vargas,55,Puno,151
+100979,José Manuel,Huamán Garrido,78,Huancayo,763
+100876,María Elena,Romero Torres,51,Lima,408
+100082,Elena,Medina Cruz,34,Andahuaylas,492
+100297,Diego,Díaz Torres,43,Ica,630
+100792,Lucía,Flores Garrido,52,Puno,331
+100234,Pedro Luis,Quispe Vega,70,Puno,374
+100678,Miguel,Rojas Huamán,62,Huancayo,671
+100047,Juan Carlos,Medina Pérez,39,Ayacucho,631
+100072,Sofía,Salazar López,74,Cusco,946
+100722,Lucía,Rojas Vega,65,Andahuaylas,775
+100197,Pedro Luis,Quispe Campos,24,Abancay,971
+100592,José Manuel,Morales Reyes,54,Cusco,351
+100371,Ana Lucía,Pérez Chávez,78,Cusco,339
+100883,Diego,Campos Romero,45,Abancay,559
+100907,Carmen,Romero Díaz,36,Cusco,385
+100634,María Elena,Sánchez Mendoza,25,Arequipa,205
+100644,Carmen,Garay Chávez,19,Lima,397
+100850,Carmen,Vega Morales,64,Lima,19
+100301,Luis,Morales Soto,67,Abancay,389
+100566,Ana Lucía,Soto Huamán,80,Huancayo,544
+100081,Pedro Luis,Mendoza Rojas,82,Tacna,574
+100388,Juan Carlos,Garay Flores,85,Arequipa,341
+100128,Pablo,Torres Campos,38,Cusco,355
+100550,Miguel,Aguilar Ramos,56,Abancay,513
+100471,Carmen,Paredes Garay,50,Puno,911
+100748,Juan Carlos,Romero Sánchez,46,Andahuaylas,349
+100045,Andrea,Vega López,29,Puno,533
+100827,Lucía,Vargas Flores,37,Puno,993
+100271,Luis,Rivera Salazar,60,Tacna,555
+100619,José Manuel,Rojas Ramos,35,Huancayo,554
+100353,Diego,Morales López,57,Ica,931
+100868,José Manuel,Vargas Rivera,36,Huancayo,939
+100368,Rosa,Huamán Garrido,33,Andahuaylas,325
+100100,José Manuel,Campos García,58,Puno,984
+100390,Elena,Pérez Chávez,53,Andahuaylas,797
+100095,Diego,Quispe López,41,Cusco,780
+100991,Carmen,Salazar Silva,47,Huancayo,237
+100345,Lucía,Vega García,63,Lima,704
+100782,Pablo,López Castillo,78,Ayacucho,188
+100221,Andrea,Díaz Díaz,35,Andahuaylas,197
+100160,Lucía,Garay Vargas,19,Arequipa,973
+100965,Elena,Flores Campos,43,Abancay,67
+100349,Rosa,Rivera Chávez,80,Ayacucho,887
+100984,Sofía,Soto Flores,72,Puno,794
+100715,María Elena,Salazar Campos,66,Ayacucho,403
+100164,María Elena,Castillo Quispe,75,Tacna,846
+100826,María Elena,Soto Flores,84,Ica,405
+100778,María Elena,Romero Torres,84,Cusco,194
+100007,Luis,Chávez Torres,56,Arequipa,472
+100891,Rosa,Vargas Pérez,24,Ica,925
+100829,José Manuel,Chávez Reyes,75,Lima,739
+100285,Ana Lucía,Mendoza Medina,35,Puno,423
+100604,Valeria,Chávez García,40,Tacna,604
+100460,Diego,Soto Chávez,29,Arequipa,331
+100226,Rosa,Cruz Campos,33,Lima,116
+100430,Sofía,Ramos Aguilar,28,Ica,724
+100987,Andrea,Campos Paredes,83,Huancayo,972
+100719,Rosa,Torres Romero,66,Cusco,786
+100666,Rosa,Rivera Huamán,37,Andahuaylas,889
+100734,José Manuel,Mendoza Medina,24,Puno,315
+100204,Luis,Campos Medina,75,Arequipa,641
+100575,Rosa,Quispe Soto,34,Abancay,3
+100028,Carmen,García Chávez,81,Tacna,556
+100617,Juan Carlos,Salazar Soto,81,Abancay,222
+100518,Pablo,Chávez Vargas,74,Lima,615
+100239,Juan Carlos,Flores Soto,53,Huancayo,643
+100224,Diego,Garay Mendoza,36,Cusco,668
+100096,Miguel,Garay López,22,Huancayo,858
+100031,Luis,Huamán Rivera,29,Cusco,111
+100033,Elena,Mendoza Mendoza,54,Huancayo,676
+100433,Rosa,Chávez Campos,64,Cusco,95
+100605,Luis,Huamán Aguilar,66,Lima,776
+100090,Elena,Reyes Romero,26,Arequipa,482
+100559,José Manuel,Quispe Cruz,53,Ayacucho,539
+100914,Elena,Castillo Rojas,44,Huancayo,59
+100759,Ana Lucía,Silva Campos,85,Lima,495
+100693,Luis,Vargas Salazar,58,Arequipa,538
+100105,Miguel,Rivera López,81,Ica,746
+100755,Pablo,Díaz Paredes,41,Huancayo,238
+100143,Luis,Rojas García,33,Cusco,476
+100229,Ana Lucía,Campos Morales,44,Huancayo,424
+100251,Elena,Garay Huamán,62,Ica,825
+100282,Diego,García Ramos,43,Arequipa,260
+100760,Pedro Luis,Pérez Pérez,82,Ica,331
+100026,Juan Carlos,Quispe Vega,60,Ayacucho,405
+100115,Juan Carlos,Reyes Mendoza,42,Ayacucho,853
+100655,Valeria,Rivera Vega,79,Tacna,816

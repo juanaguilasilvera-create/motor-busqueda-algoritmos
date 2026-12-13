@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+datos/personas.csv
+datos/modificados.csv
+resultados_piloto/
+capturas/*.png
+capturas/*.jpg
+Evidencias.zip
+resultados/modificados.csv

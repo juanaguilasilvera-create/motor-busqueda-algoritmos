@@ -1,0 +1,90 @@
+RF01 - CARGA E INDEXACIÓN
+AVL: 1000 | Trie: 1000 | Heap: 1000
+CSV: 0.007260 s | AVL: 0.006475 s | Trie: 0.002336 s | Heap: 0.001045 s
+
+RF02 - BÚSQUEDA EXACTA EXISTENTE
+100777 | Elena Chávez Cruz | 78 | Arequipa | 33
+Código 1: None
+
+RF03 - INTERVALO
+100777 | Elena Chávez Cruz | 78 | Arequipa | 33
+100778 | María Elena Romero Torres | 84 | Cusco | 194
+100779 | Miguel Chávez Campos | 28 | Huancayo | 97
+100780 | Lucía López Pérez | 74 | Ayacucho | 275
+100781 | Ana Lucía Quispe Rivera | 28 | Tacna | 628
+100782 | Pablo López Castillo | 78 | Ayacucho | 188
+100783 | José Manuel Campos Medina | 52 | Lima | 789
+100784 | Elena Ramos Soto | 39 | Lima | 135
+100785 | Carmen Mendoza Campos | 61 | Tacna | 610
+100786 | José Manuel Reyes Salazar | 51 | Ayacucho | 932
+100787 | Pedro Luis Vega Romero | 67 | Abancay | 536
+
+RF04 - PREFIJO GAR (primeras 5 coincidencias)
+100871 | Andrea García Flores | 46 | Andahuaylas | 216
+100162 | Juan Carlos García Vega | 44 | Puno | 594
+100414 | Juan Carlos García Vega | 29 | Lima | 855
+100906 | Miguel García Vargas | 29 | Arequipa | 843
+100135 | Miguel García Soto | 59 | Ica | 195
+Total: 85
+
+RF05 - CINCO MEJORES PUNTAJES
+100259 | Elena Ramos Paredes | 60 | Huancayo | 1000
+100724 | Ana Lucía Soto Sánchez | 47 | Tacna | 1000
+100004 | Andrea Morales Vega | 40 | Tacna | 999
+100510 | José Manuel Huamán Morales | 58 | Ayacucho | 998
+100927 | Carmen Reyes Salazar | 33 | Andahuaylas | 998
+
+RF06 - ASCENDENTE
+100001 | Pedro Luis Rivera Garrido | 54 | Ica | 936
+100002 | Elena Sánchez Garay | 65 | Abancay | 454
+100003 | Miguel Cruz Quispe | 23 | Andahuaylas | 504
+100004 | Andrea Morales Vega | 40 | Tacna | 999
+100005 | José Manuel Castillo Rojas | 59 | Tacna | 538
+
+RF06 - DESCENDENTE
+101000 | Carmen Flores Pérez | 29 | Puno | 689
+100999 | Miguel Mendoza Díaz | 72 | Abancay | 429
+100998 | Carmen Rojas Flores | 26 | Ayacucho | 262
+100997 | Valeria López Garrido | 49 | Ayacucho | 405
+100996 | Pedro Luis Castillo Ramos | 39 | Huancayo | 964
+
+RF07 - INSERCIÓN Y RECHAZO DE DUPLICADOS
+9000001 | Ana Garay | 24 | Andahuaylas | 999
+AVL: 1001 | Trie: 1001 | Heap: 1001
+Duplicado rechazado: Código duplicado
+
+RF08 - ACTUALIZACIÓN
+9000001 | Ana Rojas | 25 | Cusco | 1000
+Retirado de prefijo gar e incorporado a roj.
+AVL: 1001 | Trie: 1001 | Heap: 1001
+
+RF09 - ELIMINACIÓN
+Código retirado de los tres índices.
+AVL: 1000 | Trie: 1000 | Heap: 1000
+
+RF10 - INDICADORES
+Nodos visitados en búsqueda: 5
+Altura AVL: 12 | Rotaciones acumuladas: 689
+Nodos Trie: 3270 | Elementos Heap: 1000
+CSV guardado. DEMOSTRACIÓN COMPLETADA.
+
+============================================================
+
+SEGUIMIENTO MANUAL (conjunto reducido)
+Insertar AVL 30 | raíz: 30 | rotaciones: 0
+Insertar AVL 20 | raíz: 30 | rotaciones: 0
+Insertar AVL 10 | raíz: 20 | rotaciones: 1
+AVL final: raíz 20; hijo izquierdo 10; hijo derecho 30.
+Insertar Trie: Garay
+Insertar Trie: García
+Insertar Trie: Rojas
+
+Prefijo gar: solo las ramas garay y garcia
+2 | Ana García | 20 | Cusco | 500
+1 | Ana Garay | 20 | Cusco | 500
+Insertar Heap 500 -> [500]
+Insertar Heap 900 -> [900, 500]
+Insertar Heap 700 -> [900, 500, 700]
+Insertar Heap 950 -> [950, 900, 700, 500]
+Top 2: [950, 900]
+Heap restaurado: [950, 900, 700, 500]

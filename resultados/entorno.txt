@@ -1,0 +1,11 @@
+Python: 3.14.11
+SO: Windows-11-10.0.26200-SP0
+Procesador: AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+CPU lógicas: 12
+RAM total visible: 17068150784 bytes
+Archivo: datos/personas.csv
+Repeticiones: 3
+Volúmenes: [1000, 10000, 100000, 500000, 1000000]
+RSS: memoria residente real del proceso antes y después de cada fase; no es memoria exclusiva del índice ni pico.
+bytes: estimación superficial del índice (sin personas, cadenas ni atributos compartidos).
+Los tiempos de consultas excluyen impresión y comprobaciones.
